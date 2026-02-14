@@ -1,0 +1,11 @@
+{
+  "require": {
+    "php": "^8.1"
+  },
+  "scripts": {
+    "vercel": [
+      "@php -v",
+      "echo 'Ready to deploy!'"
+    ]
+  }
+}
